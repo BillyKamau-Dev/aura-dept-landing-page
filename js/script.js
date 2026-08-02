@@ -253,3 +253,114 @@ accordionItems.forEach((item) => {
     });
 
 });
+/* =================================
+   SHIPPING & RETURNS ACCORDIONS
+================================= */
+
+const policyToggles = document.querySelectorAll(".policy-toggle");
+
+policyToggles.forEach(function (toggle) {
+
+    toggle.addEventListener("click", function () {
+
+        const policyItem = toggle.closest(".policy-item");
+
+        const isOpen = policyItem.classList.contains("is-open");
+
+        if (isOpen) {
+
+            policyItem.classList.remove("is-open");
+
+            toggle.setAttribute("aria-expanded", "false");
+
+        } else {
+
+            policyItem.classList.add("is-open");
+
+            toggle.setAttribute("aria-expanded", "true");
+
+        }
+
+    });
+
+});
+/* =================================
+   FAQ MAIN ACCORDION
+================================= */
+
+const faqContainer = document.querySelector(".faq-container");
+
+const faqMainToggle = document.querySelector(".faq-main-toggle");
+
+if (faqContainer && faqMainToggle) {
+
+    faqMainToggle.addEventListener("click", function () {
+
+        const isOpen =
+            faqContainer.classList.contains("is-open");
+
+        if (isOpen) {
+
+            faqContainer.classList.remove("is-open");
+
+            faqMainToggle.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        } else {
+
+            faqContainer.classList.add("is-open");
+
+            faqMainToggle.setAttribute(
+                "aria-expanded",
+                "true"
+            );
+
+        }
+
+    });
+
+}
+
+
+/* =================================
+   FAQ QUESTIONS
+================================= */
+
+const faqQuestions =
+    document.querySelectorAll(".faq-question");
+
+faqQuestions.forEach(function (question) {
+
+    question.addEventListener("click", function () {
+
+        const faqItem =
+            question.closest(".faq-item");
+
+        const isOpen =
+            faqItem.classList.contains("is-open");
+
+        if (isOpen) {
+
+            faqItem.classList.remove("is-open");
+
+            question.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        } else {
+
+            faqItem.classList.add("is-open");
+
+            question.setAttribute(
+                "aria-expanded",
+                "true"
+            );
+
+        }
+
+    });
+
+});

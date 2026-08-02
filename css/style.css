@@ -1468,3 +1468,567 @@ body {
 
     color: #111111;
 }
+/* =================================
+   SHIPPING & DELIVERY
+   RETURNS & EXCHANGES
+================================= */
+
+.policy-section {
+    width: 100%;
+
+    background: #ffffff;
+
+    padding: 10px 18px 70px;
+}
+
+
+.policy-container {
+    width: 100%;
+
+    max-width: 390px;
+
+    margin: 0 auto;
+}
+
+
+/* =================================
+   POLICY ITEM
+================================= */
+
+.policy-item {
+    border-top: 1px solid #e5e5e5;
+}
+
+
+.policy-item:last-child {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* =================================
+   ACCORDION BUTTON
+================================= */
+
+.policy-toggle {
+    width: 100%;
+
+    min-height: 66px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border: none;
+
+    background: transparent;
+
+    color: #111111;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    text-align: left;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.policy-toggle span:first-child {
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+}
+
+
+.policy-arrow {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 28px;
+
+    height: 28px;
+
+    color: #111111;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =================================
+   OPEN ARROW
+================================= */
+
+.policy-item.is-open .policy-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =================================
+   ACCORDION CONTENT
+================================= */
+
+.policy-content {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    overflow: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease;
+}
+
+
+.policy-item.is-open .policy-content {
+    grid-template-rows: 1fr;
+}
+
+
+.policy-content-inner {
+    min-height: 0;
+
+    overflow: hidden;
+
+    padding: 0 0 0;
+}
+
+
+.policy-item.is-open .policy-content-inner {
+    padding-bottom: 28px;
+}
+
+
+/* =================================
+   POLICY BLOCKS
+================================= */
+
+.policy-block {
+    padding: 0 4px;
+
+    margin-bottom: 27px;
+}
+
+
+.policy-block:last-of-type {
+    margin-bottom: 0;
+}
+
+
+.policy-block h3 {
+    margin: 0 0 9px;
+
+    color: #222222;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    line-height: 1.4;
+}
+
+
+.policy-block p {
+    margin: 0 0 9px;
+
+    color: #666666;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    line-height: 1.7;
+}
+
+
+.policy-block p:last-child {
+    margin-bottom: 0;
+}
+
+
+.policy-block strong {
+    color: #333333;
+
+    font-weight: 700;
+}
+
+
+/* =================================
+   FREE DELIVERY
+================================= */
+
+.free-delivery {
+    display: inline-block;
+
+    margin-bottom: 2px;
+
+    color: #3d7d50 !important;
+
+    font-size: 11px;
+
+    letter-spacing: 0.6px;
+}
+
+
+/* =================================
+   WHATSAPP HELP BUTTON
+================================= */
+
+.policy-whatsapp {
+    width: 100%;
+
+    min-height: 48px;
+
+    margin-top: 30px;
+
+    padding: 0 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border: 1px solid #25d366;
+
+    border-radius: 3px;
+
+    background: #25d366;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 9.5px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.8px;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.policy-whatsapp:active {
+    transform: scale(0.98);
+}
+
+
+.policy-whatsapp:hover {
+    opacity: 0.9;
+}
+
+
+.policy-whatsapp-icon {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 25px;
+
+    height: 25px;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+
+    color: #ffffff;
+
+    font-size: 7px;
+
+    font-weight: 700;
+
+    letter-spacing: 0;
+}
+/* =================================
+   FAQ SECTION
+================================= */
+
+.faq-section {
+    width: 100%;
+
+    background: #ffffff;
+
+    padding: 0 18px 70px;
+}
+
+
+.faq-container {
+    width: 100%;
+
+    max-width: 390px;
+
+    margin: 0 auto;
+
+    border-top: 1px solid #e5e5e5;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* =================================
+   MAIN FAQ TOGGLE
+================================= */
+
+.faq-main-toggle {
+    width: 100%;
+
+    min-height: 66px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border: none;
+
+    background: transparent;
+
+    color: #111111;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    text-align: left;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.faq-main-toggle > span:first-child {
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+}
+
+
+.faq-main-icon {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 28px;
+
+    height: 28px;
+
+    color: #111111;
+
+    font-size: 19px;
+
+    font-weight: 300;
+
+    line-height: 1;
+
+    transition: transform 0.25s ease;
+}
+
+
+/* =================================
+   MAIN FAQ CONTENT
+================================= */
+
+.faq-main-content {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    overflow: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease;
+}
+
+
+.faq-container.is-open .faq-main-content {
+    grid-template-rows: 1fr;
+}
+
+
+.faq-main-inner {
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+
+/* =================================
+   FAQ INTRO
+================================= */
+
+.faq-intro {
+    margin: 0 0 22px;
+
+    color: #777777;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   FAQ QUESTION
+================================= */
+
+.faq-item {
+    border-top: 1px solid #eeeeee;
+}
+
+
+.faq-question {
+    width: 100%;
+
+    min-height: 60px;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #222222;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    text-align: left;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.faq-question > span:first-child {
+    max-width: 310px;
+
+    font-size: 10.5px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+
+.faq-question-icon {
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 24px;
+
+    height: 24px;
+
+    color: #555555;
+
+    font-size: 17px;
+
+    font-weight: 300;
+
+    transition: transform 0.25s ease;
+}
+
+
+/* =================================
+   FAQ ANSWER
+================================= */
+
+.faq-answer {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    overflow: hidden;
+
+    transition:
+        grid-template-rows 0.3s ease;
+}
+
+
+.faq-item.is-open .faq-answer {
+    grid-template-rows: 1fr;
+}
+
+
+.faq-answer p {
+    min-height: 0;
+
+    overflow: hidden;
+
+    margin: 0;
+
+    padding: 0 35px 0 0;
+
+    color: #666666;
+
+    font-size: 11.5px;
+
+    line-height: 1.7;
+
+    opacity: 0;
+
+    transition:
+        opacity 0.2s ease,
+        padding 0.3s ease;
+}
+
+
+.faq-item.is-open .faq-answer p {
+    padding-bottom: 19px;
+
+    opacity: 1;
+}
+
+
+/* =================================
+   OPEN STATES
+================================= */
+
+.faq-container.is-open .faq-main-icon {
+    transform: rotate(45deg);
+}
+
+
+.faq-item.is-open .faq-question-icon {
+    transform: rotate(45deg);
+}
