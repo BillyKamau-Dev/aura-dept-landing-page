@@ -633,3 +633,234 @@ body {
 
     color: #b5b5b5;
 }
+/* =================================
+   PRODUCT INFORMATION
+   DESCRIPTION + FEATURES
+================================= */
+
+.product-information {
+    width: 100%;
+
+    background: #ffffff;
+
+    margin-top: 4px;
+
+    border-top: 1px solid #e8e8e8;
+}
+
+
+/* =================================
+   ACCORDION ITEM
+================================= */
+
+.accordion-item {
+    width: 100%;
+
+    border-bottom: 1px solid #e8e8e8;
+}
+
+
+/* =================================
+   ACCORDION HEADER
+================================= */
+
+.accordion-header {
+    width: 100%;
+
+    min-height: 58px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    border: none;
+
+    color: #111111;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.15px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =================================
+   ARROW
+================================= */
+
+.accordion-arrow {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 25px;
+    height: 25px;
+
+    color: #111111;
+
+    font-size: 18px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+/* =================================
+   OPEN ARROW
+================================= */
+
+.accordion-item.open .accordion-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =================================
+   ACCORDION CONTENT
+================================= */
+
+.accordion-content {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    overflow: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease;
+}
+
+.accordion-item.open .accordion-content {
+    grid-template-rows: 1fr;
+}
+
+
+/* =================================
+   ACCORDION INNER
+================================= */
+
+.accordion-inner {
+    min-height: 0;
+
+    overflow: hidden;
+
+    padding: 0 20px;
+
+    color: #444444;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =================================
+   DESCRIPTION TEXT
+================================= */
+
+.accordion-inner > p {
+    margin: 0 0 15px;
+}
+
+.accordion-inner > p:first-child {
+    padding-top: 2px;
+}
+
+.description-closing {
+    margin-bottom: 21px !important;
+
+    color: #222222;
+
+    font-weight: 600;
+
+    font-style: italic;
+}
+
+
+/* =================================
+   FEATURES INTRO
+================================= */
+
+.features-intro {
+    padding-top: 2px;
+
+    margin-bottom: 21px !important;
+
+    color: #222222;
+
+    font-size: 13px;
+}
+
+
+/* =================================
+   INDIVIDUAL FEATURE
+================================= */
+
+.feature-point {
+    margin-bottom: 22px;
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.feature-point:last-child {
+    margin-bottom: 21px;
+
+    padding-bottom: 0;
+
+    border-bottom: none;
+}
+
+
+/* =================================
+   FEATURE TITLE
+================================= */
+
+.feature-point h3 {
+    margin: 0 0 5px;
+
+    color: #171717;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    letter-spacing: 0.1px;
+}
+
+
+/* =================================
+   FEATURE DESCRIPTION
+================================= */
+
+.feature-point p {
+    margin: 0;
+
+    color: #666666;
+
+    font-size: 12.5px;
+
+    line-height: 1.65;
+}

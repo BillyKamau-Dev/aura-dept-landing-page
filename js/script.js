@@ -200,3 +200,56 @@ function handleSwipe() {
     }
 
 }
+/* =================================
+   PRODUCT INFORMATION ACCORDIONS
+================================= */
+
+const accordionItems =
+    document.querySelectorAll(".accordion-item");
+
+
+accordionItems.forEach((item) => {
+
+    const header =
+        item.querySelector(".accordion-header");
+
+
+    header.addEventListener("click", () => {
+
+
+        const isAlreadyOpen =
+            item.classList.contains("open");
+
+
+        /* Close every accordion */
+
+        accordionItems.forEach((otherItem) => {
+
+            otherItem.classList.remove("open");
+
+            otherItem
+                .querySelector(".accordion-header")
+                .setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+        });
+
+
+        /* Open the selected accordion */
+
+        if (!isAlreadyOpen) {
+
+            item.classList.add("open");
+
+            header.setAttribute(
+                "aria-expanded",
+                "true"
+            );
+
+        }
+
+    });
+
+});
