@@ -2032,3 +2032,297 @@ body {
 .faq-item.is-open .faq-question-icon {
     transform: rotate(45deg);
 }
+/* =================================
+   FINAL CTA
+================================= */
+
+.final-cta {
+    width: 100%;
+
+    background: #f5f5f2;
+
+    padding: 54px 18px 58px;
+
+    text-align: center;
+}
+
+
+.final-cta-container {
+    width: 100%;
+
+    max-width: 390px;
+
+    margin: 0 auto;
+}
+
+
+/* =================================
+   BRAND LABEL
+================================= */
+
+.final-cta-brand {
+    display: block;
+
+    margin-bottom: 13px;
+
+    color: #777777;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    line-height: 1;
+}
+
+
+/* =================================
+   HEADLINE
+================================= */
+
+.final-cta h2 {
+    margin: 0;
+
+    color: #111111;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+    line-height: 1.2;
+}
+
+
+/* =================================
+   PRODUCT NAME
+================================= */
+
+.final-cta-product {
+    margin: 14px 0 0;
+
+    color: #555555;
+
+    font-size: 9.5px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    line-height: 1.5;
+}
+
+
+/* =================================
+   FINAL CTA PRICE
+================================= */
+
+.final-cta-price {
+    margin-top: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
+
+.final-current-price {
+    color: #d62828;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+
+.final-old-price {
+    color: #333333;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    text-decoration: line-through;
+
+    text-decoration-thickness: 1px;
+}
+
+
+/* =================================
+   ORDER BUTTON
+================================= */
+
+.final-order-button {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 100%;
+
+    max-width: 280px;
+
+    min-height: 50px;
+
+    margin: 25px auto 0;
+
+    padding: 0 20px;
+
+    background: #25d366;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 3px;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.3px;
+
+    line-height: 1;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.final-order-button:hover {
+    opacity: 0.9;
+}
+
+
+.final-order-button:active {
+    transform: scale(0.98);
+}
+
+
+/* =================================
+   SUPPORTING TEXT
+================================= */
+
+.final-cta-support {
+    margin: 11px 0 0;
+
+    color: #777777;
+
+    font-size: 10px;
+
+    font-weight: 400;
+
+    letter-spacing: 0.2px;
+
+    line-height: 1.5;
+}
+/* =================================
+   SOCIAL MEDIA SECTION
+================================= */
+
+.social-section {
+    width: 100%;
+
+    background: #ffffff;
+
+    padding: 30px 18px 34px;
+}
+
+
+.social-container {
+    width: 100%;
+
+    max-width: 390px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+
+/* =================================
+   SOCIAL ICON BUTTON
+================================= */
+
+.social-link {
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.social-link:active {
+    transform: scale(0.92);
+}
+
+
+/* =================================
+   INSTAGRAM
+================================= */
+
+.instagram-link {
+    color: #E1306C;
+}
+
+
+/* =================================
+   FACEBOOK
+================================= */
+
+.facebook-link {
+    color: #1877F2;
+}
+
+
+/* =================================
+   TIKTOK
+================================= */
+
+.tiktok-link {
+    color: #111111;
+}
+
+
+/* =================================
+   PINTEREST
+================================= */
+
+.pinterest-link {
+    color: #E60023;
+}
