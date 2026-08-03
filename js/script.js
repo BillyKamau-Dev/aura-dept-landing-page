@@ -30,17 +30,127 @@ setInterval(showNextAnnouncement, 4000);
 const menuButton =
     document.querySelector(".menu-button");
 
-menuButton.addEventListener("click", function () {
+const mobileMenu =
+    document.querySelector("#mobile-menu");
 
-    const isOpen =
-        menuButton.getAttribute("aria-expanded") === "true";
 
-    menuButton.setAttribute(
-        "aria-expanded",
-        String(!isOpen)
-    );
+/* =================================
+   OPEN / CLOSE MENU
+================================= */
 
-});
+if (menuButton && mobileMenu) {
+
+    menuButton.addEventListener("click", function () {
+
+        const isOpen =
+            menuButton.getAttribute("aria-expanded") === "true";
+
+
+        if (isOpen) {
+
+            closeMobileMenu();
+
+        } else {
+
+            openMobileMenu();
+
+        }
+
+    });
+
+
+    /* =================================
+       OPEN MENU
+    ================================== */
+
+    function openMobileMenu() {
+
+        menuButton.setAttribute(
+            "aria-expanded",
+            "true"
+        );
+
+        menuButton.setAttribute(
+            "aria-label",
+            "Close menu"
+        );
+
+        mobileMenu.classList.add("is-open");
+
+        mobileMenu.setAttribute(
+            "aria-hidden",
+            "false"
+        );
+
+    }
+
+
+    /* =================================
+       CLOSE MENU
+    ================================== */
+
+    function closeMobileMenu() {
+
+        menuButton.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+        menuButton.setAttribute(
+            "aria-label",
+            "Open menu"
+        );
+
+        mobileMenu.classList.remove("is-open");
+
+        mobileMenu.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+    }
+
+
+    /* =================================
+       CLOSE AFTER MENU LINK IS CLICKED
+    ================================== */
+
+    const mobileMenuLinks =
+        document.querySelectorAll(
+            ".mobile-menu-link"
+        );
+
+
+    mobileMenuLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            closeMobileMenu();
+
+        });
+
+    });
+
+
+    /* =================================
+       CLOSE MENU WHEN USER SCROLLS
+    ================================== */
+
+    window.addEventListener("scroll", function () {
+
+        if (
+            menuButton.getAttribute(
+                "aria-expanded"
+            ) === "true"
+        ) {
+
+            closeMobileMenu();
+
+        }
+
+    }, { passive: true });
+
+}
 /* =================================
    PRODUCT IMAGE GALLERY
 ================================= */
@@ -364,3 +474,56 @@ faqQuestions.forEach(function (question) {
     });
 
 });
+
+
+/* =================================
+   ABOUT AURA DEPT. ACCORDION
+================================= */
+
+const aboutSection =
+    document.querySelector(".about-section");
+
+const aboutToggle =
+    document.querySelector(".about-toggle");
+
+
+if (aboutSection && aboutToggle) {
+
+    aboutToggle.addEventListener(
+        "click",
+        function () {
+
+            const isOpen =
+                aboutSection.classList.contains(
+                    "is-open"
+                );
+
+
+            if (isOpen) {
+
+                aboutSection.classList.remove(
+                    "is-open"
+                );
+
+                aboutToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            } else {
+
+                aboutSection.classList.add(
+                    "is-open"
+                );
+
+                aboutToggle.setAttribute(
+                    "aria-expanded",
+                    "true"
+                );
+
+            }
+
+        }
+    );
+
+}

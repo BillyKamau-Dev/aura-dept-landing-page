@@ -2535,3 +2535,335 @@ body {
 .footer-legal a:hover {
     color: #aaaaaa;
 }
+/* =================================
+   MOBILE MENU
+================================= */
+
+.mobile-menu {
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    background: #0b0b0b;
+
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+
+    padding: 4px 20px 8px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-8px);
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s ease;
+
+    z-index: 1000;
+}
+
+
+/* OPEN STATE */
+
+.mobile-menu.is-open {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+
+/* =================================
+   MENU LINKS
+================================= */
+
+.mobile-menu-link {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    min-height: 54px;
+
+    padding: 0 4px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.2px;
+
+    border-bottom: 1px solid #292929;
+
+    transition:
+        color 0.2s ease,
+        padding-left 0.2s ease;
+}
+
+
+/* Remove divider from last item */
+
+.mobile-menu-link:last-child {
+    border-bottom: none;
+}
+
+
+/* Hover / touch feedback */
+
+.mobile-menu-link:hover {
+    color: #dddddd;
+
+    padding-left: 7px;
+}
+
+
+/* =================================
+   MENU ARROWS
+================================= */
+
+.menu-arrow {
+    color: #777777;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    transition:
+        transform 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.mobile-menu-link:hover .menu-arrow {
+    color: #ffffff;
+
+    transform: translateX(3px);
+}
+
+
+/* =================================
+   MENU BUTTON → X ANIMATION
+================================= */
+
+.menu-button span {
+    transition:
+        transform 0.25s ease,
+        opacity 0.2s ease;
+}
+
+
+/* Top line */
+
+.menu-button[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+
+
+/* Middle line */
+
+.menu-button[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+
+/* Bottom line */
+
+.menu-button[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+}
+/* =================================
+   ABOUT AURA DEPT.
+================================= */
+
+.about-section {
+    width: 100%;
+
+    background: #ffffff;
+
+    border-top: 1px solid #e6e6e6;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+
+/* =================================
+   ABOUT TOGGLE
+================================= */
+
+.about-toggle {
+    width: 100%;
+
+    min-height: 62px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: pointer;
+
+    color: #111111;
+
+    text-align: left;
+}
+
+
+/* =================================
+   ABOUT TITLE
+================================= */
+
+.about-title {
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+}
+
+
+/* =================================
+   ABOUT ARROW
+================================= */
+
+.about-arrow {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 24px;
+
+    height: 24px;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+/* =================================
+   OPEN STATE
+================================= */
+
+.about-section.is-open
+.about-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =================================
+   ABOUT CONTENT
+================================= */
+
+.about-content {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    transition:
+        grid-template-rows 0.35s ease;
+}
+
+
+/* =================================
+   INNER CONTENT
+================================= */
+
+.about-inner {
+    overflow: hidden;
+
+    padding: 0 20px;
+
+    opacity: 0;
+
+    transition:
+        opacity 0.25s ease,
+        padding 0.35s ease;
+}
+
+
+/* =================================
+   OPEN CONTENT
+================================= */
+
+.about-section.is-open
+.about-content {
+    grid-template-rows: 1fr;
+}
+
+
+.about-section.is-open
+.about-inner {
+    padding-top: 4px;
+
+    padding-bottom: 28px;
+
+    opacity: 1;
+}
+
+
+/* =================================
+   ABOUT HEADLINE
+================================= */
+
+.about-inner h3 {
+    margin: 0 0 18px;
+
+    max-width: 300px;
+
+    font-size: 18px;
+
+    line-height: 1.35;
+
+    font-weight: 600;
+
+    letter-spacing: -0.2px;
+
+    color: #111111;
+}
+
+
+/* =================================
+   ABOUT PARAGRAPHS
+================================= */
+
+.about-inner p {
+    margin: 0 0 14px;
+
+    max-width: 340px;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    font-weight: 400;
+
+    color: #555555;
+}
+
+
+.about-inner p:last-child {
+    margin-bottom: 0;
+}
